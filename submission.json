@@ -1,0 +1,245 @@
+{
+  "treatments": [
+    {
+      "patient_id": "P1",
+      "doctor_id": "Doctor_T",
+      "start_time": 0,
+      "end_time": 7
+    },
+    {
+      "patient_id": "P2",
+      "doctor_id": "Doctor_C",
+      "start_time": 0,
+      "end_time": 5
+    },
+    {
+      "patient_id": "P3",
+      "doctor_id": "Doctor_G",
+      "start_time": 0,
+      "end_time": 4
+    },
+    {
+      "patient_id": "P4",
+      "doctor_id": "Doctor_G",
+      "start_time": 4,
+      "end_time": 10
+    },
+    {
+      "patient_id": "P5",
+      "doctor_id": "Doctor_C",
+      "start_time": 5,
+      "end_time": 9
+    },
+    {
+      "patient_id": "P7",
+      "doctor_id": "Doctor_T",
+      "start_time": 7,
+      "end_time": 12
+    },
+    {
+      "patient_id": "P8",
+      "doctor_id": "Doctor_C",
+      "start_time": 9,
+      "end_time": 15
+    },
+    {
+      "patient_id": "P13",
+      "doctor_id": "Doctor_G",
+      "start_time": 10,
+      "end_time": 15
+    },
+    {
+      "patient_id": "P10",
+      "doctor_id": "Doctor_T",
+      "start_time": 12,
+      "end_time": 19
+    },
+    {
+      "patient_id": "P14",
+      "doctor_id": "Doctor_C",
+      "start_time": 15,
+      "end_time": 21
+    },
+    {
+      "patient_id": "P19",
+      "doctor_id": "Doctor_G",
+      "start_time": 15,
+      "end_time": 20
+    },
+    {
+      "patient_id": "P16",
+      "doctor_id": "Doctor_T",
+      "start_time": 19,
+      "end_time": 27
+    },
+    {
+      "patient_id": "P25",
+      "doctor_id": "Doctor_G",
+      "start_time": 20,
+      "end_time": 25
+    },
+    {
+      "patient_id": "P20",
+      "doctor_id": "Doctor_C",
+      "start_time": 21,
+      "end_time": 27
+    },
+    {
+      "patient_id": "P22",
+      "doctor_id": "Doctor_G",
+      "start_time": 25,
+      "end_time": 32
+    },
+    {
+      "patient_id": "P31",
+      "doctor_id": "Doctor_T",
+      "start_time": 27,
+      "end_time": 32
+    },
+    {
+      "patient_id": "P26",
+      "doctor_id": "Doctor_C",
+      "start_time": 27,
+      "end_time": 33
+    },
+    {
+      "patient_id": "P32",
+      "doctor_id": "Doctor_G",
+      "start_time": 32,
+      "end_time": 38
+    },
+    {
+      "patient_id": "P37",
+      "doctor_id": "Doctor_T",
+      "start_time": 32,
+      "end_time": 37
+    },
+    {
+      "patient_id": "P38",
+      "doctor_id": "Doctor_C",
+      "start_time": 33,
+      "end_time": 39
+    },
+    {
+      "patient_id": "P28",
+      "doctor_id": "Doctor_T",
+      "start_time": 37,
+      "end_time": 45
+    },
+    {
+      "patient_id": "P34",
+      "doctor_id": "Doctor_G",
+      "start_time": 38,
+      "end_time": 45
+    },
+    {
+      "patient_id": "P11",
+      "doctor_id": "Doctor_C",
+      "start_time": 39,
+      "end_time": 43
+    },
+    {
+      "patient_id": "P17",
+      "doctor_id": "Doctor_C",
+      "start_time": 43,
+      "end_time": 47
+    },
+    {
+      "patient_id": "P40",
+      "doctor_id": "Doctor_T",
+      "start_time": 45,
+      "end_time": 53
+    },
+    {
+      "patient_id": "P6",
+      "doctor_id": "Doctor_G",
+      "start_time": 45,
+      "end_time": 48
+    },
+    {
+      "patient_id": "P23",
+      "doctor_id": "Doctor_C",
+      "start_time": 47,
+      "end_time": 51
+    },
+    {
+      "patient_id": "P29",
+      "doctor_id": "Doctor_G",
+      "start_time": 48,
+      "end_time": 52
+    },
+    {
+      "patient_id": "P35",
+      "doctor_id": "Doctor_C",
+      "start_time": 51,
+      "end_time": 55
+    },
+    {
+      "patient_id": "P9",
+      "doctor_id": "Doctor_G",
+      "start_time": 52,
+      "end_time": 55
+    },
+    {
+      "patient_id": "P15",
+      "doctor_id": "Doctor_G",
+      "start_time": 55,
+      "end_time": 58
+    },
+    {
+      "patient_id": "P21",
+      "doctor_id": "Doctor_G",
+      "start_time": 58,
+      "end_time": 61
+    },
+    {
+      "patient_id": "P27",
+      "doctor_id": "Doctor_G",
+      "start_time": 61,
+      "end_time": 64
+    },
+    {
+      "patient_id": "P33",
+      "doctor_id": "Doctor_G",
+      "start_time": 64,
+      "end_time": 67
+    },
+    {
+      "patient_id": "P39",
+      "doctor_id": "Doctor_G",
+      "start_time": 67,
+      "end_time": 70
+    },
+    {
+      "patient_id": "P12",
+      "doctor_id": "Doctor_G",
+      "start_time": 70,
+      "end_time": 72
+    },
+    {
+      "patient_id": "P18",
+      "doctor_id": "Doctor_G",
+      "start_time": 72,
+      "end_time": 74
+    },
+    {
+      "patient_id": "P24",
+      "doctor_id": "Doctor_G",
+      "start_time": 74,
+      "end_time": 76
+    },
+    {
+      "patient_id": "P30",
+      "doctor_id": "Doctor_G",
+      "start_time": 76,
+      "end_time": 78
+    },
+    {
+      "patient_id": "P36",
+      "doctor_id": "Doctor_G",
+      "start_time": 78,
+      "end_time": 80
+    }
+  ],
+  "estimated_total_risk": 3072
+}
